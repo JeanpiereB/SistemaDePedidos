@@ -1,0 +1,33 @@
+# Archivos de build y distribucion generados por Ant/NetBeans
+/build/
+/dist/
+/bin/
+
+# Configuraciones y archivos de cache de NetBeans que son especificos del usuario
+/nbproject/private/
+/nbproject/genfiles.properties
+/nbproject/classpath-javadoc.xml
+/nbproject/lastModified.html
+/nbproject/rest-config.xml
+*.orig
+
+# Archivos compilados de Java (Bytecode)
+*.class
+
+# Archivos de paquete (JAR, WAR, etc.)
+*.jar
+*.war
+*.zip
+*.log
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+
+# AGREGAR ESTAS LINEAS PARA IGNORAR CONFIGURACIONES ESPECIFICAS
+/nbproject/private/
+/nbproject/genfiles.properties
+/nbproject/classpath-javadoc.xml
+/nbproject/lastModified.html
+/nbproject/rest-config.xml
+*.orig
